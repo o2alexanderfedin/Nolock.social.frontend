@@ -12,7 +12,7 @@ Implement a complete IPFS decentralized filesystem for NoLock.Social using Helia
 ## Context & Requirements
 
 ### Architecture Document Reference
-Read the comprehensive architecture document at: `/Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/docs/architecture/ipfs-helia-filesystem.md`
+Read the comprehensive architecture document at: `~/Projects/nolock.social/Nolock.social.frontend/docs/architecture/ipfs-helia-filesystem.md`
 
 This document contains:
 - Complete vertical slice architecture alignment
@@ -291,7 +291,7 @@ public class IpfsFileSystemService : IIpfsFileSystem, IAsyncDisposable
 ### Build & Compile
 ```bash
 # C# Build
-cd /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend
+cd ~/Projects/nolock.social/Nolock.social.frontend
 dotnet build --no-incremental
 
 # TypeScript/JavaScript (if using TypeScript)

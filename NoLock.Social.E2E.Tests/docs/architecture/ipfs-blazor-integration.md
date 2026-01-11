@@ -365,4 +365,4 @@ public async Task GetContent_VerifiesContentIntegrity()
 - Implement security tests BEFORE cryptographic operations
 - Maintain zero performance overhead constraint
 
-**Files Created**: `/Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.E2E.Tests/docs/architecture/ipfs-blazor-integration.md`
+**Files Created**: `~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.E2E.Tests/docs/architecture/ipfs-blazor-integration.md`

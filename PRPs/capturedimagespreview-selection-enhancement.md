@@ -44,23 +44,23 @@ Implement a unified selection system that intelligently switches between:
 ```yaml
 # MUST READ - Include these in your context window
 
-- file: /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/Camera/CapturedImagesPreview.razor
+- file: ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/Camera/CapturedImagesPreview.razor
   why: Current implementation to modify, existing patterns to follow
   critical: Lines 22-24 (click handler), Lines 106-109 (current parameters), Lines 113-127 (event handling patterns)
 
-- file: /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/docs/proposals/capturedimagespreview-selection-refactoring/enhanced-minimal-data-binding-design.md  
+- file: ~/Projects/nolock.social/Nolock.social.frontend/docs/proposals/capturedimagespreview-selection-refactoring/enhanced-minimal-data-binding-design.md  
   why: Complete technical specification with TRIZ analysis and implementation details
   critical: Step-by-step implementation guide, CSS patterns, usage examples
 
-- file: /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/Camera/FullscreenImageViewer.razor
+- file: ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/Camera/FullscreenImageViewer.razor
   why: EventCallback patterns to mirror - lines 36 (parameter declaration), 86 (invocation pattern)
   critical: "await OnClosed.InvokeAsync()" pattern
 
-- file: /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/Camera/CameraCapture.razor  
+- file: ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/Camera/CameraCapture.razor  
   why: EventCallback<T> patterns - lines 144-145 (strongly typed callbacks), 345-348 (HasDelegate checking)
   critical: "if (OnImageCaptured.HasDelegate)" pattern for optional callbacks
 
-- file: /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/DocumentManager.razor
+- file: ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components/DocumentManager.razor
   why: Conditional CSS class patterns to follow - line 149 'class="page-item @(SelectedPageIndex == index ? "selected" : "")"'
   critical: Ternary operator pattern for conditional classes
 
@@ -387,7 +387,7 @@ PARENT_COMPONENT_IMPLEMENTATION:
 
 ```bash
 # Run these FIRST - fix any errors before proceeding
-cd /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components
+cd ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components
 dotnet build
 
 # Expected: No errors. If errors, READ the error and fix.
@@ -525,7 +525,7 @@ namespace NoLock.Social.Components.Tests.Camera
 
 ```bash
 # Run and iterate until passing:
-cd /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components.Tests
+cd ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Components.Tests
 dotnet test --filter "CapturedImagesPreviewSelectionTests" -v
 # If failing: Read error, understand root cause, fix code, re-run
 ```
@@ -534,7 +534,7 @@ dotnet test --filter "CapturedImagesPreviewSelectionTests" -v
 
 ```bash
 # Build and run the application
-cd /Users/alexanderfedin/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Web
+cd ~/Projects/nolock.social/Nolock.social.frontend/NoLock.Social.Web
 dotnet run
 
 # Manual testing checklist:
